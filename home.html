@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 style="text-align:center;">🍴 Divya's Recipe Book</h1>
+
+<p style="text-align:center; font-style:italic;">
+    "Cooking is love made visible ❤️"
+</p>
+
+<div class="card-container">
+
+<div class="card" onclick="go('dashboard.html')">Veg 🍃</div>
+<div class="card" onclick="go('dashboard.html')">Non-Veg 🍗</div>
+<div class="card" onclick="go('dashboard.html')">Desserts 🍰</div>
+<div class="card" onclick="go('dashboard.html')">Snacks 🍟</div>
+<div class="card" onclick="go('dashboard.html')">Shakes 🥤</div>
+
+</div>
+
+<script>
+function go(page){
+    window.location.href = page;
+}
+</script>
+
+</body>
+</html>
